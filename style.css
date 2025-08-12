@@ -1,0 +1,96 @@
+*{
+   margin : 0;
+  padding : 0;
+   box-sizing : border-box;
+}
+html, body{
+   width : 100%;
+   height : 100%;
+}
+body{
+    color: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+#calculator{
+    height: 500px;
+    width: 340px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+    border-radius: 20px;
+    background:linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.2));
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    row-gap: 10px;
+}
+h1{
+    color: white;
+    font-size: 39px;
+    margin-bottom: 20px;
+    text-align: center;
+    text-shadow: 5px 3px 5px rgb(7, 7, 7);
+}
+#display{
+    width: 274px;
+    height: 41px;
+    border-radius: 9px;
+    text-align: right;
+    padding: 0 10px;
+    font-size: 22px;
+    border: 1px solid #ccc;
+}
+#display ::placeholder{
+    font-weight: bold;
+}
+button{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+    transition: background-color 0.3s, transform 0.3s;
+    margin: 3px;
+}
+button:hover{
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+
+}
+button:active{
+    transform: scale(0.9);
+}
+
+.operators{
+    background-color: #ff9800;
+    color: white;
+}
+.operators:hover{
+    background-color: #e68900;
+}
+.operators:active{
+    background-color: #cc7a00;
+}
+
