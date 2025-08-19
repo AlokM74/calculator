@@ -94,3 +94,32 @@ button:active{
     background-color: #cc7a00;
 }
 
+@media (max-width:1080px){
+    #calculator{
+        width: 800px;
+        height: 1100px;
+    }
+    h1{
+        font-size: 85px;
+    }
+    #display{
+        width: 645px;
+        height: 85px;
+        border-radius: 15px;
+        text-align: right;
+        padding: 0 10px;
+        font-size: 40px;
+        border: 1px solid #ccc;
+    }
+
+    button{
+        height: 155px;
+        width: 155px;
+        font-size: 40px;
+        color: white;
+        margin: 3px;
+    }
+
+
+}
+
